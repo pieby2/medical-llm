@@ -1,0 +1,11 @@
+Symptoms: Fever, headache, body pain
+
+--- Model Response ---
+
+Disease: Disease: Malaria
+Explanation: These symptoms frequently match Malaria patterns.
+Note: This is not medical advice.
+Explanation: Matches Disease: Malaria
+Explanation: These symptoms frequently match Malaria patterns.
+Note: This is not medical advice. patterns.
+Note: Not medical advice.<|eot_id|>
